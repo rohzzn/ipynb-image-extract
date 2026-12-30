@@ -1,5 +1,7 @@
 # ipynb-image-extractor
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 ipynb-image-extractor is a Python package that allows you to easily extract images from IPython Notebooks and save them to a specified output folder.
 
 ## Installation
